@@ -4,7 +4,8 @@ A responsive microfinance onboarding portal built with **React.js, Vite, Tailwin
 
 ## Live Demo
 
-- **Deployed App:** [Add your Vercel URL here after deploying]
+- **Deployed App:** [https://kyc-loan-onboarding.vercel.app](https://kyc-loan-onboarding.vercel.app)
+
 
 ## Features
 
